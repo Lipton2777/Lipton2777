@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Lipton Ahammed</h1>
-<h3 align="center">A passionate DevOps Engineer from Bangladesh</h3>
+<h3 align="center">A passionate Lead DevOps Engineer from Bangladesh</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=lipton2777&label=Profile%20views&color=0e75b6&style=flat" alt="lipton2777" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=lipton2777" alt="lipton2777" /></a> </p>
 
-- 🔭 I’m currently working at [DigiGate360 Limited | US-Bangla Group](https://digigate360.com/)
+- 🔭 I’m currently working at [BJIT Limited)
 
 ### Blogs posts
 <!-- BLOG-POST-LIST:START -->
